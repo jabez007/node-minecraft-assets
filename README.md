@@ -19,8 +19,18 @@ console.log("https://raw.githubusercontent.com/rom1504/minecraft-assets/master/d
 console.log(mcAssets.textureContent["wheat_seeds"].texture)
 ```
 
+## Java Edition 26.3
+
+```js
+const assets = require('minecraft-assets')('26.3')
+console.log(assets.getTexture('poplar_planks')) // blocks/poplar_planks
+```
+
+When working from a Git checkout, run `git submodule update --init` to load the pinned
+[26.3 asset revision](https://github.com/jabez007/minecraft-assets/commit/a03f57ab73c1b5ff6ccc4c38317557ef948262c5).
+For the three air blocks, `getImageContent` returns `null`.
+
 ## Documentation
 
  * See [doc/api.md](doc/api.md)
  * See [doc/history.md](doc/history.md)
- 
